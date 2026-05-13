@@ -1,0 +1,136 @@
+*{
+    margin: 1;
+    padding: 1;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #8b0000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width: 1000px;
+    margin: auto;
+    background-color: #b30000;
+}
+
+.topo{
+    width: 100%;
+}
+
+.topo img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero{
+    
+    max-height: 400px;
+    height: 100%;
+}
+.titulo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    color: black;
+    
+    background-size: cover;
+}
+
+.texto-titulo{
+    text-align: center;
+}
+
+.texto-titulo h1{
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.texto-titulo p{
+    font-size: 28px;
+}
+
+.icone{
+    font-size: 45px;
+}
+
+.info{
+    background-color: #8f0000;
+    margin: 0 60px 30px;
+    padding: 12px;
+    display: flex;
+    justify-content: space-around;
+    color: black;
+    font-weight: bold;
+}
+
+.conteudo{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.cardapio,
+.promocoes,
+.tabela{
+    background-color: #b22222;
+    padding: 20px;
+    color: black;
+}
+
+.cardapio{
+    width: 45%;
+}
+
+.lado-direito{
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cardapio h2,
+.promocoes h2,
+.tabela h2{
+    margin-bottom: 15px;
+    font-size: 35px;
+}
+
+.cardapio h3{
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.cardapio ul{
+    margin-left: 20px;
+}
+
+.cardapio li{
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.promocoes p{
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.tabela table{
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+.tabela th,
+.tabela td{
+    padding: 10px;
+    text-align: center;
+}
+
+.bebidas{
+    margin-top: 25px;
+}
